@@ -44,6 +44,7 @@ const TabNavigator = () => {
         headerTintColor: '#ffffff',
         headerTitleStyle: {
           fontWeight: 'bold',
+          fontFamily: 'Sansita_700Bold',
         },
       })}
     >
